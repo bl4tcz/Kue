@@ -17,7 +17,7 @@ using plain HTML, CSS, and JavaScript with no build step and no dependencies.
 ## Run locally
 
 ```bash
-git clone https://github.com/eynort/Kue.git
+git clone https://github.com/bl4tcz/Kue.git
 cd Kue
 python3 -m http.server 8000   # or any static server
 # open http://localhost:8000
@@ -41,7 +41,7 @@ python3 -m http.server 8000   # or any static server
 
 **Bryant Caballero**, Senior Full Stack Developer:
 [portfolio](https://dev.criollolabs.com) ·
-[LinkedIn](https://www.linkedin.com/in/bryantdev/) ·
-[GitHub](https://github.com/eynort)
+[LinkedIn](https://www.linkedin.com/in/bl4tcz/) ·
+[GitHub](https://github.com/bl4tcz)
 
 If you found it useful, a ⭐ helps others find it.
