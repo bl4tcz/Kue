@@ -1,6 +1,6 @@
 # Kue: a fast, no-framework dictionary
 
-**[Live demo](https://eynort.github.io/Kue/)** · Vanilla JavaScript · [Free Dictionary API](https://dictionaryapi.dev/)
+**[Live demo](https://bl4tcz.github.io/Kue/)** · Vanilla JavaScript · [Free Dictionary API](https://dictionaryapi.dev/)
 
 ![Kue screenshot](./screenshot.png)
 
