@@ -1,12 +1,47 @@
-![Screenshot](/screenshot.png)
+# Kue: a fast, no-framework dictionary
 
-## Kue
-Kue is a personal project to practice with "real" projects and improve my knowledge about HTML, CSS, JavaScript, API. If you have any comments that help improve any of the aspects of this you are completely welcome!!!
+**[Live demo](https://eynort.github.io/Kue/)** · Vanilla JavaScript · [Free Dictionary API](https://dictionaryapi.dev/)
 
-### Author
+![Kue screenshot](./screenshot.png)
 
-- [Twitter](https://twitter.com/BryantDev_)
+Kue looks up any word and shows its definitions, examples, and phonetics,
+using plain HTML, CSS, and JavaScript with no build step and no dependencies.
 
-- [Github](https://github.com/veD-tnayrB/)
+## Features
 
-#### Made with ❤
+- Word lookup against the public [Free Dictionary API](https://dictionaryapi.dev/) (`fetch` + `async/await`)
+- Loading, "not found", and empty states with their own illustrations
+- Responsive layout, works on phones
+- Zero dependencies: open `index.html` and it runs
+
+## Run locally
+
+```bash
+git clone https://github.com/eynort/Kue.git
+cd Kue
+python3 -m http.server 8000   # or any static server
+# open http://localhost:8000
+```
+
+## Project structure
+
+| Path | What it is |
+| :--- | :--- |
+| `index.html` | Page markup |
+| `app.js` | API calls and app flow |
+| `js/ui.js` | DOM rendering |
+| `css/styles.css` | Styles |
+| `assets/resources/` | SVG illustrations for each state |
+
+## License
+
+[MIT](./LICENSE)
+
+## Author
+
+**Bryant Caballero**, Senior Full Stack Developer:
+[portfolio](https://dev.criollolabs.com) ·
+[LinkedIn](https://www.linkedin.com/in/bryantdev/) ·
+[GitHub](https://github.com/eynort)
+
+If you found it useful, a ⭐ helps others find it.
